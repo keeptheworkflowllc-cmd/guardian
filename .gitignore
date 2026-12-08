@@ -1,0 +1,13 @@
+# Guardian v1.2 — files that must never be committed.
+# (Public repo: this file ships with the repo so a clone never leaks
+# runtime state. config.py is safe to commit as-is — it holds no
+# secrets; the ntfy topic and share URLs come from env vars only.)
+
+# Python
+__pycache__/
+*.pyc
+
+# Guardian runtime state (generated when it runs)
+guardian_state.json
+guardian.jsonl
+guardian_heartbeat.json
